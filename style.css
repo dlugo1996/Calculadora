@@ -1,0 +1,71 @@
+/* === Estilos generales del cuerpo de la página === */
+body {
+  background: #e8f0fe;            /* Color de fondo claro (azul muy suave) */
+  font-family: Arial, sans-serif; /* Tipo de letra de todo el documento */
+  display: flex;                  /* Usa Flexbox para centrar contenido */
+  justify-content: center;        /* Centra horizontalmente */
+  align-items: center;            /* Centra verticalmente */
+  height: 100vh;                  /* Ocupa toda la altura de la ventana del navegador */
+}
+
+/* === Contenedor principal de la calculadora === */
+.calculadora {
+  background: #222;                           /* Fondo oscuro para contraste */
+  padding: 20px;                              /* Espacio interno */
+  border-radius: 15px;                        /* Bordes redondeados */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.3);     /* Sombra para efecto de profundidad */
+  width: 300px;                               /* Ancho fijo de la calculadora */
+}
+
+/* === Pantalla de la calculadora (campo donde se muestran números) === */
+#pantalla {
+  width: 94%;                  /* Casi todo el ancho del contenedor */
+  height: 50px;                /* Altura de la pantalla */
+  background: #fff;            /* Fondo blanco */
+  border: none;                /* Sin bordes visibles */
+  border-radius: 10px;         /* Bordes redondeados */
+  text-align: right;           /* Texto alineado a la derecha (como las calculadoras reales) */
+  font-size: 2em;              /* Tamaño grande de texto para mejor visibilidad */
+  padding: 10px;               /* Espacio interno */
+  margin-bottom: 15px;         /* Separación inferior respecto a los botones */
+}
+
+/* === Contenedor de los botones === */
+.botones {
+  display: grid;                       /* Usa un diseño de cuadrícula (grid layout) */
+  grid-template-columns: repeat(4, 1fr); /* 4 columnas iguales (1fr = una fracción del espacio disponible) */
+  gap: 10px;                            /* Espacio entre los botones */
+}
+
+/* === Estilo general de todos los botones === */
+.btn {
+  background: #444;            /* Fondo gris oscuro */
+  color: white;                /* Texto en color blanco */
+  font-size: 1.3em;            /* Tamaño de texto moderadamente grande */
+  padding: 15px;               /* Tamaño del botón */
+  border: none;                /* Sin borde exterior */
+  border-radius: 10px;         /* Bordes redondeados */
+  cursor: pointer;             /* Cambia el cursor a una mano al pasar sobre el botón */
+  transition: background 0.2s; /* Suaviza el cambio de color al pasar el cursor */
+}
+
+/* === Efecto al pasar el ratón sobre un botón === */
+.btn:hover {
+  background: #666;            /* Cambia a un tono más claro de gris */
+}
+
+/* === Botón especial "=" (igual) === */
+.igual {
+  grid-row: span 2;            /* Ocupa dos filas de alto en la cuadrícula */
+  background: #0078ff;         /* Color azul llamativo */
+}
+
+/* === Efecto hover del botón igual === */
+.igual:hover {
+  background: #005ecb;         /* Azul más oscuro al pasar el ratón */
+}
+
+/* === Botón del "0" (más ancho) === */
+.cero {
+  grid-column: span 2;         /* Ocupa dos columnas de ancho en la cuadrícula */
+}

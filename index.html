@@ -1,0 +1,64 @@
+<!-- Indica que este es un documento HTML5 -->
+<!DOCTYPE html>
+<html lang="es"> <!-- El idioma del documento es español -->
+
+<head>
+  <!-- Define el conjunto de caracteres que usa el documento -->
+  <meta charset="UTF-8" />
+
+  <!-- Hace que la página se adapte correctamente a distintos dispositivos (celulares, tablets, etc.) -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Título que aparecerá en la pestaña del navegador -->
+  <title>Calculadora</title>
+
+  <!-- Enlace al archivo CSS externo que contiene los estilos visuales -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Contenedor principal de la calculadora -->
+  <div class="calculadora">
+
+    <!-- Pantalla donde se muestran los números y resultados -->
+    <!-- El atributo 'readonly' evita que el usuario escriba directamente en el campo -->
+    <input type="text" id="pantalla" placeholder="0" readonly />
+
+    <!-- Contenedor de todos los botones -->
+    <div class="botones">
+
+      <!-- Fila 1: Botones de control y operaciones básicas -->
+      <button class="btn" onclick="limpiar()">C</button> <!-- Limpia toda la pantalla -->
+      <button class="btn" onclick="agregar('/')">÷</button> <!-- Divide -->
+      <button class="btn" onclick="agregar('*')">×</button> <!-- Multiplica -->
+      <button class="btn" onclick="borrarUltimo()">⌫</button> <!-- Borra el último carácter -->
+
+      <!-- Fila 2: Números 7, 8, 9 y resta -->
+      <button class="btn" onclick="agregar('7')">7</button>
+      <button class="btn" onclick="agregar('8')">8</button>
+      <button class="btn" onclick="agregar('9')">9</button>
+      <button class="btn" onclick="agregar('-')">-</button>
+
+      <!-- Fila 3: Números 4, 5, 6 y suma -->
+      <button class="btn" onclick="agregar('4')">4</button>
+      <button class="btn" onclick="agregar('5')">5</button>
+      <button class="btn" onclick="agregar('6')">6</button>
+      <button class="btn" onclick="agregar('+')">+</button>
+
+      <!-- Fila 4: Números 1, 2, 3 y botón igual -->
+      <button class="btn" onclick="agregar('1')">1</button>
+      <button class="btn" onclick="agregar('2')">2</button>
+      <button class="btn" onclick="agregar('3')">3</button>
+      <button class="btn igual" onclick="calcular()">=</button> <!-- Ejecuta la operación -->
+
+      <!-- Fila 5: Botón 0 y punto decimal -->
+      <!-- El botón 'cero' probablemente tiene un estilo especial en CSS para ocupar más espacio -->
+      <button class="btn cero" onclick="agregar('0')">0</button>
+      <button class="btn" onclick="agregar('.')">.</button>
+    </div>
+  </div>
+
+  <!-- Vincula el archivo JavaScript donde están las funciones que hacen funcionar la calculadora -->
+  <script src="script.js"></script>
+</body>
+</html>
